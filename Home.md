@@ -1,7 +1,7 @@
 
 
 # Composing software
-Go to [this](/SGS-Trainings-Wiki/Functional-Programming-Guide/Composing-software) page.
+Go to [this](https://github.com/juanpablocruz/Functional/wiki/Composing-software) page.
 
 # Pure functions or referential transparency
 Go to [this](/SGS-Trainings-Wiki/Functional-Programming-Guide/Pure-functions-or-referential-transparency) page.
