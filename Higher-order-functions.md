@@ -240,5 +240,7 @@ Paste that into a console´s `Main` method to see it in action.
 
 # Reference links:
 [Higher-Order Functions](https://eloquentjavascript.net/05_higher_order.html): Chapter 5 of Eloquent JavaScript by Marijn Haverbeke.
+
 [Higher Order Functions](https://medium.com/javascript-scene/higher-order-functions-composing-software-5365cf2cbe99): Part of the Composing Sofware series by Eric Elliott.
+
 [Higher-Order Functions in JavaScript](https://www.sitepoint.com/higher-order-functions-javascript/) by M. David Green for Sitepoint.
