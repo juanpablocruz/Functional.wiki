@@ -1,0 +1,1 @@
+In this wiki I will try to explain the main concepts of functional programming with some examples
